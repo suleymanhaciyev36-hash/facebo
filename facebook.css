@@ -1,0 +1,87 @@
+body {
+    background-color: rgb(74, 74, 255);
+}
+div {
+    padding-left: 350px;
+    padding-top: 100px;
+}
+article {
+    border: 1px solid black;
+    background-color: white;
+    width: 370px;
+    border-radius: 10px;
+    font-family: Arial, sans-serif;
+    display: inline-block;
+    margin-left: 20px;
+    
+}
+h1 {
+    text-align: center;
+}
+input {
+    padding: 13px;
+    margin-left: 20px;
+    margin-top: 15px;
+    border-radius: 5px;
+    width: 290px;
+    border-color: rgb(163, 163, 163);
+}
+#parol {
+    display: block;
+    text-align: center;
+    margin-top: 10px;
+    text-decoration: none;
+    color: rgb(98, 74, 255);
+
+}
+a {
+    text-decoration: none;
+    color: rgb(98, 74, 255);
+}
+p {
+    text-align: center;
+    color: rgb(63, 63, 63);
+}
+.or {
+    color: rgb(189, 189, 189);
+}
+.btn1 {
+    background-color: rgb(89, 89, 255);
+    color: white;
+    border-radius: 7px;
+    padding: 12px;
+    width:320px;
+    text-align: center;
+    margin-left: 20px;
+    margin-top: 10px;
+    border-color: rgba(124, 124, 124, 0.221);
+}
+.btn2 {
+    background-color: rgb(59, 59, 255);
+    border-radius: 7px;
+    text-align: center;
+    width: 320px;
+    padding: 12px;
+    color: beige;
+    font-size: 1em;
+    margin-left: 20px;
+    border-color: rgba(124, 124, 124, 0.221);
+}
+.btn3 {
+    background-color: rgb(255, 255, 255);
+    border-radius: 7px;
+    text-align: center;
+    width: 320px;
+    padding: 12px;
+    color: rgb(117, 117, 117);
+    font-size: 1em;
+    margin-left: 20px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    border-color: rgba(124, 124, 124, 0.221);
+}
+img {
+    width: 10%;
+    display: flex;
+    margin-left: 20px;
+}
